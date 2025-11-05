@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    background-image: url(images/paris.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    box-sizing: border-box;
+}
+
+#mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-wrap: wrap;
+}
+#clock {
+    font-size: 10rem;
+    font-family: monospace;
+    color: #0c0c0cec;
+    background-color: rgba(255, 255, 255, 0.027); /* semi-transparent background */
+    backdrop-filter: blur(50px);
+    -webkit-backdrop-filter: blur(100px); /* Safari support */
+    border-radius: 20px;
+    padding: 20px 40px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
